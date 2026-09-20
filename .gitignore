@@ -1,0 +1,30 @@
+# --- Système ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.tmp/
+.cache/
+
+# --- Fichiers lourds : on les garde sur le disque, pas dans git ---
+# Les JPEG/PNG de refs/ sont versionnés (ce sont les sources de vérité).
+# Les formats ci-dessous sont trop gros pour git : range-les localement,
+# ou active git-lfs si tu veux vraiment les versionner.
+*.raw
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.dng
+*.psd
+*.psb
+*.ai
+*.mp4
+*.mov
+*.avi
+*.prproj
+*.aep
+
+# --- Sorties intermédiaires ---
+runs/**/tmp/
+runs/**/*.tmp
